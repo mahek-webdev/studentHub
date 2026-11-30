@@ -1,0 +1,158 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+/* Header*/
+header {
+    background-color: #174ea6;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* navigation */
+nav {
+    background-color: #123b7a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #ffd166;
+}
+
+/*sections*/
+section {
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    width:85%;
+    max-width: 1000px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #174ea6;
+    margin-bottom: 20px;
+}
+
+/*registration form*/
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+label {
+    font-weight: bold;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+ input:focus, select:focus {
+    outline: none;
+    border-color: #174ea6;
+}
+/* Buttons */
+button {
+    background-color: #174ea6;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #123b7a;
+}
+
+/*dashboard */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+th {
+    background-color: #174ea6;
+    color: white;
+}
+
+/*footer*/
+footer {
+        background-color: #123b7a;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 30px;
+}
+
+/* Mobile responsive*/
+@media (max-width:600px) {
+    section {
+        width: 95%;
+        padding: 15px;
+    }
+    nav a {
+        margin: 7px;
+    }
+    table {
+        font-size: 12px;
+    }
+
+    /* Dashboard Improvements */
+#dashboard h3 {
+    margin-bottom: 15px;
+    color: #174ea6;
+}
+
+#search {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+table {
+    background-color: white;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+tbody tr:hover {
+    background-color: #eef4ff;
+}
+
+td button {
+    background-color: #dc3545;
+    padding: 8px 12px;
+}
+
+td button:hover {
+    background-color: #b02a37;
+}
+}
